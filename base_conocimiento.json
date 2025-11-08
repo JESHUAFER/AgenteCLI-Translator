@@ -1,0 +1,102 @@
+{
+    "reglas": [
+        {
+            "cisco": "show ip interface brief",
+            "mikrotik": "/interface print",
+            "contexto": "diagnostico_interfaces",
+            "confianza": 0.97,
+            "usos": 14,
+            "fecha_creacion": "2025-11-01 10:00:00",
+            "confianza_semantica": 0.885
+        },
+        {
+            "cisco": "show running-config",
+            "mikrotik": "/export",
+            "contexto": "diagnostico_configuracion",
+            "confianza": 0.93,
+            "usos": 10,
+            "fecha_creacion": "2025-11-01 10:05:00"
+        },
+        {
+            "cisco": "show ip route",
+            "mikrotik": "/ip route print",
+            "contexto": "diagnostico_rutas",
+            "confianza": 0.9400000000000001,
+            "usos": 11,
+            "fecha_creacion": "2025-11-01 10:10:00",
+            "confianza_semantica": 0.755
+        },
+        {
+            "cisco": "show version",
+            "mikrotik": "/system resource print",
+            "contexto": "diagnostico_version",
+            "confianza": 0.9,
+            "usos": 8,
+            "fecha_creacion": "2025-11-01 10:15:00"
+        },
+        {
+            "cisco": "interface gigabitethernet0/0",
+            "mikrotik": "/interface ethernet set ether1",
+            "contexto": "configuracion_interface",
+            "confianza": 0.9,
+            "usos": 7,
+            "fecha_creacion": "2025-11-01 10:20:00"
+        },
+        {
+            "cisco": "interface gigabitethernet0/1",
+            "mikrotik": "/interface ethernet set ether2",
+            "contexto": "configuracion_interface",
+            "confianza": 0.9,
+            "usos": 6,
+            "fecha_creacion": "2025-11-01 10:25:00"
+        },
+        {
+            "cisco": "ip address",
+            "mikrotik": "/ip address add",
+            "contexto": "configuracion_ip",
+            "confianza": 0.88,
+            "usos": 6,
+            "fecha_creacion": "2025-11-01 10:30:00"
+        },
+        {
+            "cisco": "router ospf",
+            "mikrotik": "/routing ospf instance",
+            "contexto": "enrutamiento_ospf",
+            "confianza": 0.87,
+            "usos": 5,
+            "fecha_creacion": "2025-11-01 10:40:00"
+        },
+        {
+            "cisco": "router bgp",
+            "mikrotik": "/routing bgp connection",
+            "contexto": "enrutamiento_bgp",
+            "confianza": 0.86,
+            "usos": 4,
+            "fecha_creacion": "2025-11-01 10:45:00"
+        },
+        {
+            "cisco": "show vlan brief",
+            "mikrotik": "/interface vlan print",
+            "contexto": "configuracion_vlan",
+            "confianza": 0.9,
+            "usos": 6,
+            "fecha_creacion": "2025-11-01 10:50:00"
+        },
+        {
+            "cisco": "show access-lists",
+            "mikrotik": "/ip firewall filter print",
+            "contexto": "listas_acceso",
+            "confianza": 0.9,
+            "usos": 5,
+            "fecha_creacion": "2025-11-01 10:55:00"
+        },
+        {
+            "cisco": "access-list",
+            "mikrotik": "/ip firewall filter add",
+            "contexto": "listas_acceso",
+            "confianza": 0.85,
+            "usos": 4,
+            "fecha_creacion": "2025-11-01 11:00:00"
+        }
+    ]
+}

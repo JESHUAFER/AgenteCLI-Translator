@@ -1,0 +1,5 @@
+[2025-11-07 18:02:10] CISCO_MIKROTIK: show ip route -> /ip route print
+[2025-11-07 18:13:12] CISCO_MIKROTIK: show vlan brief -> /interface vlan print
+[2025-11-07 18:33:37] CISCO_MIKROTIK: show ip interfaces brief -> /ip route print (spaCy similitud=0.755)
+[2025-11-07 18:34:13] CISCO_MIKROTIK: show ip interface br -> /interface print (spaCy similitud=0.885)
+[2025-11-07 19:52:48] CISCO_MIKROTIK: show ip interface brief -> /interface print (spaCy similitud=0.885)
